@@ -3,6 +3,11 @@ name: Zerocracy vitals
 
 on:
   workflow_dispatch:
+    inputs:
+      job_name:
+        description: Zerocracy job name without .fb (1–32 lowercase letters, digits or hyphens)
+        type: string
+        required: true
 
 permissions: read-all
 
@@ -11,7 +16,7 @@ concurrency:
   cancel-in-progress: false
 
 env:
-  FACTBASE: ${{ github.event.repository.name }}.fb
+  FACTBASE: ${{ inputs.job_name }}.fb
 
 jobs:
   report:

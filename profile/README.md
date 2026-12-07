@@ -6,8 +6,11 @@
 [Zerocracy] boosts the productivity of software teams by rewarding and punishing programmers when they deserve it.
 
 First, you get a token at [zerocracy.com][Zerocracy].
-Then, you add a new GitHub Actions workflow with the [judges-action] plugin to your GitHub repository.
-Finally, you get a report similar to [this one][vitals].
+Add the [example workflow][judges-action] to one repository in your project.
+It collects activity with `judges-action`, renders the report with [pages-action],
+and deploys it to the `gh-pages` branch.
+[Enable GitHub Pages][publishing] for the root of that branch to view your
+project's vitals report, like [ours][vitals].
 You and all your team members will know who contributes how much.
 You will be able to reward them based on this information.
 You can also let [Zerocracy] distribute money among programmers, according to their contribution.
@@ -18,3 +21,5 @@ If you want to discuss, join our [Telegram chat](https://t.me/zerocracy).
 [vitals]: https://zerocracy.github.io/judges-action/zerocracy-vitals.html
 [how-it-works]: https://www.zerocracy.com/how-it-works
 [judges-action]: https://github.com/zerocracy/judges-action
+[pages-action]: https://github.com/zerocracy/pages-action
+[publishing]: https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site
